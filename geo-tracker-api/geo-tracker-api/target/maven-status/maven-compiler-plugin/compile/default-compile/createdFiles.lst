@@ -1,0 +1,12 @@
+za\co\csir\tenant\Tenant.class
+za\co\csir\geo\TokenStorage.class
+za\co\csir\TestRun.class
+za\co\csir\geo\AuthResource.class
+za\co\csir\tenant\TenantRepository.class
+za\co\csir\tenant\Address.class
+za\co\csir\tenant\AddressRepository.class
+za\co\csir\geo\AuthService.class
+za\co\csir\geo\UserCredentials.class
+za\co\csir\tenant\Location.class
+za\co\csir\GreetingResource.class
+za\co\csir\AssetResource.class
